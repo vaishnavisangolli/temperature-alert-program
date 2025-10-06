@@ -1,13 +1,18 @@
+# temperature_check.py
 
+# Accept temperature from the user
+temperature = float(input("Enter temperature in °C: "))
 
-
-temperature = float(input("Enter temperature in Celsius: "))
-
-
+# Determine status
 if temperature <= 30:
     status = "Normal"
 else:
     status = "Hot"
 
-print(f"Temperature: {temperature}Celsius")
-print(f"Status:{status}")
+# Convert to Fahrenheit
+fahrenheit = (temperature * 9/5) + 32
+
+# Display result
+print(f"Temperature: {temperature}°C")
+print(f"Status: {status}")
+print(f"Temperature in Fahrenheit: {fahrenheit}°F")
